@@ -3,7 +3,6 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Hero } from "@/components/sections/Hero";
 import { Services } from "@/components/sections/Services";
 import { WhyUs } from "@/components/sections/WhyUs";
-import { Testimonial } from "@/components/sections/Testimonial";
 import { Contact } from "@/components/sections/Contact";
 import { Footer } from "@/components/layout/Footer";
 import { WhatsAppFloat } from "@/components/shared/WhatsAppFloat";
@@ -38,7 +37,6 @@ function Index() {
         <Hero />
         <Services />
         <WhyUs />
-        <Testimonial />
         <Contact />
       </main>
       <Footer />

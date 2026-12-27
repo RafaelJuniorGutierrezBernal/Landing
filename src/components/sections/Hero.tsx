@@ -1,6 +1,6 @@
 import heroImg from "@/assets/hero-clinic.jpg";
 import { siteConfig } from "@/config/site";
-import { Star, Sparkles } from "lucide-react";
+import { Sparkles } from "lucide-react";
 
 export function Hero() {
   return (
@@ -10,11 +10,7 @@ export function Hero() {
 
       <div className="relative mx-auto max-w-7xl px-5 lg:px-8 py-16 lg:py-24 grid lg:grid-cols-2 gap-12 items-center">
         <div className="animate-fade-up">
-          <div className="inline-flex items-center gap-2 rounded-full bg-white/70 backdrop-blur px-4 py-1.5 text-sm font-semibold text-navy border border-primary/20 shadow-sm">
-            <Star size={16} className="fill-primary text-primary" />
-            {siteConfig.hero.badge}
-          </div>
-          <h1 className="mt-5 font-display font-extrabold text-5xl md:text-6xl lg:text-7xl leading-[1.05] text-navy">
+          <h1 className="font-display font-extrabold text-5xl md:text-6xl lg:text-7xl leading-[1.05] text-navy">
             {siteConfig.hero.titlePart1}
             <br />
             <span className="text-primary">{siteConfig.hero.titlePart2}</span>
@@ -37,19 +33,6 @@ export function Hero() {
             >
               {siteConfig.hero.ctaSecondary}
             </a>
-          </div>
-          <div className="mt-10 flex items-center gap-6 text-sm text-navy/70">
-            <div className="flex -space-x-2">
-              {[1, 2, 3, 4].map((i) => (
-                <div
-                  key={i}
-                  className="w-9 h-9 rounded-full border-2 border-white bg-gradient-to-br from-primary to-accent"
-                />
-              ))}
-            </div>
-            <p>
-              <span className="font-bold text-navy">{siteConfig.hero.stats}</span> {siteConfig.hero.statsText}
-            </p>
           </div>
         </div>
 

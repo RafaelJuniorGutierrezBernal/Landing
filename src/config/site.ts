@@ -5,7 +5,7 @@ export const siteConfig = {
   slogan: "Tu sonrisa, nuestra pasión.",
   description: "Consultorio odontológico en Barranquilla. Atención profesional, cálida y amigable para toda la familia. Agenda tu cita por WhatsApp.",
   titleSEO: "Denti Smile · Odontología en Barranquilla",
-  descriptionSEO: "Tu sonrisa, nuestra pasión. Clínica dental 5 estrellas, ambiente inclusivo en el barrio Metropolitana.",
+  descriptionSEO: "Tu sonrisa, nuestra pasión. Consultorio odontológico en Barranquilla, ambiente inclusivo en el barrio Metropolitana.",
 
   // Contacto
   contact: {
@@ -34,14 +34,11 @@ export const siteConfig = {
 
   // Hero Section
   hero: {
-    badge: "Calificación 5 estrellas en Barranquilla",
     titlePart1: "Tu sonrisa,",
     titlePart2: "nuestra pasión.",
     subtitle: "Consultorio odontológico en Barranquilla. Atención profesional, cálida y amigable para toda la familia.",
     ctaPrimary: "Agenda tu cita",
     ctaSecondary: "Ver servicios",
-    stats: "+500 pacientes",
-    statsText: "confían en nosotros",
     floatingBadge1: { icon: "🦷", title: "Sonrisas felices", subtitle: "Cada día en Denti Smile" },
     floatingBadge2: { icon: "🏳️‍🌈", title: "LGBTQ+ friendly" },
   },
@@ -67,11 +64,6 @@ export const siteConfig = {
     title: "Más que una clínica, una familia",
     items: [
       {
-        icon: "⭐",
-        title: "Calificación 5 estrellas",
-        desc: "Nuestros pacientes nos recomiendan por la calidad y la calidez de nuestro servicio.",
-      },
-      {
         icon: "🏳️‍🌈",
         title: "Ambiente inclusivo",
         desc: "Espacio amigable y respetuoso para toda la comunidad. Aquí todos sonríen.",
@@ -84,14 +76,6 @@ export const siteConfig = {
     ],
   },
 
-  // Testimonial Section
-  testimonial: {
-    quote: "“Llegué con miedo al odontólogo y me fui sonriendo de oreja a oreja. El equipo de Denti Smile me hizo sentir en casa desde el primer momento. Profesionales, amables y con un trato humano increíble. ¡Totalmente recomendados!”",
-    authorInitials: "VM",
-    authorName: "Valentina Martínez",
-    authorRole: "Paciente · Barranquilla",
-  },
-  
   // Footer
   footer: {
     copyright: `© ${new Date().getFullYear()} Denti Smile. Todos los derechos reservados.`,

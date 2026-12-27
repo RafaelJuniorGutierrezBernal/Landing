@@ -29,14 +29,13 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "Denti Smile · Odontología en Barranquilla" },
+      { name: "description", content: "Tu sonrisa, nuestra pasión. Consultorio odontológico en Barranquilla, ambiente inclusivo en el barrio Metropolitana." },
+      { name: "author", content: "Denti Smile" },
+      { property: "og:title", content: "Denti Smile · Odontología en Barranquilla" },
+      { property: "og:description", content: "Tu sonrisa, nuestra pasión. Consultorio odontológico en Barranquilla, ambiente inclusivo en el barrio Metropolitana." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
       {
@@ -52,7 +51,7 @@ export const Route = createRootRoute({
 
 function RootShell({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="es">
       <head>
         <HeadContent />
       </head>

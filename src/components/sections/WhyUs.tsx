@@ -13,7 +13,7 @@ export function WhyUs() {
             {siteConfig.whyUs.title}
           </h2>
         </div>
-        <div className="mt-14 grid md:grid-cols-3 gap-6">
+        <div className="mt-14 grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
           {siteConfig.whyUs.items.map((it, i) => (
             <div
               key={it.title}
